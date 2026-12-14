@@ -1,0 +1,639 @@
+{
+ "_note": "Baseline of fundamental expected elements by discipline. NOT a closed catalogue: items absent from this file are never flagged. An element is reported missing only when its 'when' trade context is present in the BOQ. Patterns/when keywords are matched as whole words.",
+ "disciplines": {
+  "BUILDING": [
+   {
+    "id": "B-EXC",
+    "name": "Excavation",
+    "patterns": [
+     "excavat"
+    ],
+    "when": [
+     "concrete",
+     "foundation",
+     "footing",
+     "blockwork"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-FOOT",
+    "name": "Foundations / footings",
+    "patterns": [
+     "footing",
+     "foundation",
+     "pad base",
+     "strip found",
+     "raft"
+    ],
+    "when": [
+     "column",
+     "wall",
+     "blockwork",
+     "superstructure"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-COL",
+    "name": "Columns",
+    "patterns": [
+     "column"
+    ],
+    "when": [
+     "beam",
+     "slab",
+     "blockwork",
+     "reinforc",
+     "formwork"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-BEAM",
+    "name": "Beams",
+    "patterns": [
+     "beam"
+    ],
+    "when": [
+     "column",
+     "slab"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-SLAB",
+    "name": "Slabs",
+    "patterns": [
+     "slab"
+    ],
+    "when": [
+     "column",
+     "beam",
+     "formwork"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-FORM",
+    "name": "Formwork",
+    "patterns": [
+     "formwork",
+     "shuttering"
+    ],
+    "when": [
+     "concrete"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-REINF",
+    "name": "Reinforcement",
+    "patterns": [
+     "reinforc",
+     "rebar",
+     "bars",
+     "mesh",
+     "fabric"
+    ],
+    "when": [
+     "concrete"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "B-WALL",
+    "name": "Walling (block/brick)",
+    "patterns": [
+     "blockwork",
+     "brickwork",
+     "walling",
+     "masonry",
+     "block wall"
+    ],
+    "when": [
+     "plaster",
+     "paint",
+     "door",
+     "window",
+     "column",
+     "slab"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-DPC",
+    "name": "Damp-proof course / membrane",
+    "patterns": [
+     "dpc",
+     "damp proof",
+     "damp-proof",
+     "dpm",
+     "damp proofing"
+    ],
+    "when": [
+     "blockwork",
+     "brickwork",
+     "walling"
+    ],
+    "severity": "Low"
+   },
+   {
+    "id": "B-ROOF",
+    "name": "Roof covering",
+    "patterns": [
+     "roof covering",
+     "roofing",
+     "roof sheet",
+     "roof tile",
+     "iron sheet",
+     "roof"
+    ],
+    "when": [
+     "truss",
+     "purlin",
+     "fascia",
+     "rafter",
+     "roof structure"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-DOOR",
+    "name": "Doors",
+    "patterns": [
+     "door"
+    ],
+    "when": [
+     "window",
+     "plaster",
+     "paint",
+     "floor finish",
+     "ceiling",
+     "roof covering",
+     "roofing"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-WIN",
+    "name": "Windows",
+    "patterns": [
+     "window",
+     "glazing"
+    ],
+    "when": [
+     "door",
+     "plaster",
+     "paint",
+     "floor finish",
+     "ceiling",
+     "roof covering",
+     "roofing"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-FLR",
+    "name": "Floor finishes",
+    "patterns": [
+     "floor finish",
+     "floor tile",
+     "tiling",
+     "screed",
+     "terrazzo",
+     "vinyl",
+     "granite",
+     "flooring"
+    ],
+    "when": [
+     "plaster",
+     "paint",
+     "door",
+     "window",
+     "ceiling"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-PLAS",
+    "name": "Wall plaster / render",
+    "patterns": [
+     "plaster",
+     "render"
+    ],
+    "when": [
+     "paint",
+     "door",
+     "window",
+     "floor finish",
+     "ceiling"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-PAINT",
+    "name": "Painting / decoration",
+    "patterns": [
+     "paint",
+     "emulsion",
+     "decorat"
+    ],
+    "when": [
+     "plaster",
+     "render",
+     "ceiling",
+     "door",
+     "window"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "B-CEIL",
+    "name": "Ceilings",
+    "patterns": [
+     "ceiling"
+    ],
+    "when": [
+     "roof covering",
+     "roofing",
+     "first floor",
+     "paint"
+    ],
+    "severity": "Low"
+   },
+   {
+    "id": "B-SAN",
+    "name": "Sanitary fittings",
+    "patterns": [
+     "wc",
+     "water closet",
+     "wash hand basin",
+     "basin",
+     "sanitary",
+     "toilet"
+    ],
+    "when": [
+     "toilet",
+     "bathroom",
+     "sanitary",
+     "plumbing",
+     "soil pipe"
+    ],
+    "severity": "Low"
+   },
+   {
+    "id": "B-RWG",
+    "name": "Rainwater goods",
+    "patterns": [
+     "gutter",
+     "rainwater",
+     "downpipe",
+     "fascia"
+    ],
+    "when": [
+     "roof covering",
+     "roofing",
+     "roof sheet",
+     "roof tile"
+    ],
+    "severity": "Low"
+   },
+   {
+    "id": "B-STAIR",
+    "name": "Staircases",
+    "patterns": [
+     "stair",
+     "balustrade",
+     "handrail"
+    ],
+    "when": [
+     "first floor",
+     "second floor",
+     "upper floor",
+     "staircase"
+    ],
+    "severity": "Low"
+   },
+   {
+    "id": "B-PRELIM",
+    "name": "Preliminaries / general items",
+    "patterns": [
+     "preliminar",
+     "site establishment",
+     "mobili",
+     "insurance",
+     "temporary",
+     "setting out"
+    ],
+    "when": [
+     "door",
+     "window",
+     "roof covering",
+     "roofing",
+     "plaster",
+     "paint"
+    ],
+    "severity": "Medium"
+   }
+  ],
+  "ELECTRICAL": [
+   {
+    "id": "E-DB",
+    "name": "Distribution boards",
+    "patterns": [
+     "distribution board",
+     "db ",
+     "consumer unit",
+     "switchboard"
+    ],
+    "when": [
+     "socket",
+     "light",
+     "cable",
+     "conduit"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "E-CAB",
+    "name": "Cables / wiring",
+    "patterns": [
+     "cable",
+     "wiring",
+     "wire"
+    ],
+    "when": [
+     "socket",
+     "light",
+     "db",
+     "conduit"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "E-COND",
+    "name": "Conduits / trunking",
+    "patterns": [
+     "conduit",
+     "trunking",
+     "cable tray"
+    ],
+    "when": [
+     "socket",
+     "light",
+     "cable"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "E-LIGHT",
+    "name": "Lighting points / luminaires",
+    "patterns": [
+     "light",
+     "luminaire",
+     "lamp"
+    ],
+    "when": [
+     "socket",
+     "cable",
+     "db"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "E-SOCK",
+    "name": "Socket outlets",
+    "patterns": [
+     "socket"
+    ],
+    "when": [
+     "light",
+     "cable",
+     "db"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "E-EARTH",
+    "name": "Earthing",
+    "patterns": [
+     "earth"
+    ],
+    "when": [
+     "db",
+     "cable",
+     "socket"
+    ],
+    "severity": "Medium"
+   }
+  ],
+  "PLUMBING": [
+   {
+    "id": "P-PIPE",
+    "name": "Water supply pipework",
+    "patterns": [
+     "water pipe",
+     "supply pipe",
+     "ppr",
+     "hdpe",
+     "pipework",
+     "pipe"
+    ],
+    "when": [
+     "tap",
+     "basin",
+     "wc",
+     "tank",
+     "valve"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "P-VALVE",
+    "name": "Valves / isolating valves",
+    "patterns": [
+     "valve",
+     "stop cock",
+     "gate valve"
+    ],
+    "when": [
+     "pipe",
+     "tap",
+     "tank"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "P-SOIL",
+    "name": "Soil and waste pipework",
+    "patterns": [
+     "soil pipe",
+     "waste pipe",
+     "upvc",
+     "drain"
+    ],
+    "when": [
+     "wc",
+     "basin",
+     "sink"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "P-FIX",
+    "name": "Sanitary appliances",
+    "patterns": [
+     "wc",
+     "basin",
+     "sink",
+     "shower",
+     "urinal"
+    ],
+    "when": [
+     "pipe",
+     "soil",
+     "waste"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "P-TANK",
+    "name": "Water storage",
+    "patterns": [
+     "tank",
+     "cistern"
+    ],
+    "when": [
+     "pipe",
+     "valve",
+     "booster"
+    ],
+    "severity": "Low"
+   }
+  ],
+  "MECHANICAL": [
+   {
+    "id": "M-UNIT",
+    "name": "Air-conditioning / ventilation units",
+    "patterns": [
+     "air condition",
+     "ahu",
+     "fcu",
+     "split unit",
+     "fan",
+     "chiller",
+     "vrf"
+    ],
+    "when": [
+     "duct",
+     "refrigerant",
+     "hvac",
+     "ventilation"
+    ],
+    "severity": "High"
+   },
+   {
+    "id": "M-DUCT",
+    "name": "Ductwork",
+    "patterns": [
+     "duct"
+    ],
+    "when": [
+     "ahu",
+     "fan",
+     "diffuser",
+     "grille"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "M-REF",
+    "name": "Refrigerant / chilled-water pipework",
+    "patterns": [
+     "refrigerant",
+     "chilled water",
+     "copper pipe"
+    ],
+    "when": [
+     "split unit",
+     "vrf",
+     "chiller",
+     "fcu"
+    ],
+    "severity": "Medium"
+   },
+   {
+    "id": "M-CTRL",
+    "name": "Controls / commissioning",
+    "patterns": [
+     "control",
+     "commission",
+     "balanc"
+    ],
+    "when": [
+     "ahu",
+     "vrf",
+     "chiller",
+     "fcu"
+    ],
+    "severity": "Low"
+   }
+  ]
+ },
+ "discipline_keywords": {
+  "BUILDING": [
+   "concrete",
+   "blockwork",
+   "brickwork",
+   "excavat",
+   "plaster",
+   "roof",
+   "foundation",
+   "slab",
+   "column",
+   "formwork",
+   "screed",
+   "floor finish",
+   "paint",
+   "door",
+   "window"
+  ],
+  "ELECTRICAL": [
+   "cable",
+   "conduit",
+   "socket",
+   "luminaire",
+   "distribution board",
+   "switch",
+   "earthing",
+   "lighting",
+   "mccb",
+   "trunking"
+  ],
+  "PLUMBING": [
+   "wc",
+   "basin",
+   "pipework",
+   "soil pipe",
+   "waste pipe",
+   "valve",
+   "tap",
+   "water tank",
+   "ppr",
+   "sanitary"
+  ],
+  "MECHANICAL": [
+   "ahu",
+   "fcu",
+   "duct",
+   "chiller",
+   "air condition",
+   "hvac",
+   "ventilation",
+   "vrf",
+   "refrigerant",
+   "diffuser"
+  ]
+ }
+}

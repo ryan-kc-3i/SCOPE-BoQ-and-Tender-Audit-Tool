@@ -1,0 +1,6 @@
+[
+  {"name":"Sand bedding/backing and paving", "a":["sand bedding","sand backing","bedding sand"], "b":["paving","paving blocks","interlocking blocks"], "relationship":"similar_quantity", "tolerance_pct":5, "note":"Often measured over the same plan area; confirm build-up and measurement rules."},
+  {"name":"Tile bedding/adhesive and floor tiling", "a":["tile bedding","tile adhesive","bedding for tiles"], "b":["floor tiling","ceramic floor tiles","porcelain floor tiles"], "relationship":"similar_quantity", "tolerance_pct":5, "note":"May share area, but thickness, waste and measurement conventions can differ."},
+  {"name":"Plaster/render and paint to same surfaces", "a":["plastering","internal plaster","rendering"], "b":["painting walls","emulsion paint","wall painting"], "relationship":"related_quantity", "tolerance_pct":15, "note":"Related surface areas, but openings, coats and separate surfaces can cause valid differences."},
+  {"name":"Floor screed and floor finish", "a":["floor screed","cement sand screed"], "b":["floor finish","floor tiles","flooring"], "relationship":"related_quantity", "tolerance_pct":15, "note":"Related floor areas, but finishes may apply only to selected rooms or areas."}
+]
