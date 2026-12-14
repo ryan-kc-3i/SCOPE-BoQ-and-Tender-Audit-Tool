@@ -1,0 +1,8 @@
+openpyxl>=3.1.2,<4
+PySide6>=6.6,<7
+pypdf>=4.0,<7
+xlrd>=2.0,<3
+reportlab>=4.0,<5
+cryptography>=42
+Pillow>=10
+pytest>=8.0,<10
